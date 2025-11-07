@@ -1,5 +1,6 @@
+import React from "react";
 import { SelectedPage } from "@/shared/types";
-import { motion, scale } from "framer-motion";
+import { motion } from "framer-motion";
 import AnchorLink from "react-anchor-link-smooth-scroll";
 
 const childVariant = {
@@ -8,7 +9,7 @@ const childVariant = {
 };
 
 type Props = {
-  icon: JSX.Element;
+  icon: React.ReactNode;
   title: string;
   description: string;
   setSelectedPage: (value: SelectedPage) => void;

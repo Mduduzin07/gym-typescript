@@ -1,4 +1,3 @@
-import { h1 } from "framer-motion/client"
 
 type Props = {children:React.ReactNode}
 

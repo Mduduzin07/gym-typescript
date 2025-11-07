@@ -1,7 +1,6 @@
 import { useState } from "react";
 import Link from "./Link";
 import Logo from "@/assets/Logo.png";
-import { div } from "framer-motion/client";
 import type { SelectedPage } from "@/shared/types";
 import useMediaQuery from "@/hooks/useMediaQuery";
 import ActionButton from "@/shared/ActionButton";
